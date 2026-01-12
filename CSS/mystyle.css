@@ -1,0 +1,183 @@
+.pirata-one-regular {
+  font-family: "Pirata One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        background-color: transparent;
+    }
+}
+body{
+    background-image: url(../images/barrels.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: #072007;
+    background-attachment: fixed;
+    max-height: 100vh;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+h1{
+    color :orangered;
+    font-family:pirata one;
+    font-size: 100px;
+    margin-bottom: 5px;
+    margin-top: 1px;
+    background-color: transparent
+    
+}
+.titre{
+    background-color: transparent;
+}
+h2  {
+    color :orangered;
+    font-family:pirata one;
+    font-size: 50px;
+    margin-bottom: 5px;
+    margin-top: 1px;
+    
+}
+h3{
+    color :orangered;
+    font-family:work sans;
+    
+}
+h4{
+    color :white;
+    font-family:work sans;
+    
+}
+p{
+    color :white;
+    font-family:work sans;
+    
+}
+a{
+    font-family:work sans;
+    
+}
+img{
+    border-radius: 20px;
+    width: auto;
+    max-width: 600px;
+}
+li{
+    color:white;
+    
+}
+div{
+    background-color: transparent;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 5px;
+}
+.container{
+    display: flex;
+    gap: 5px;
+    background-color: transparent;
+}
+.container1{
+    display: flex;
+    gap:5px;
+    background-color: transparent;
+    margin: 1px;
+    height: auto;
+    width: 100%;
+}
+
+.container2{
+    display: flex;
+    gap:5px;
+    background-color: transparent;
+    margin: 1px;
+    width: 100%;
+}
+.container3{
+    display: flex;
+    gap:5px;
+    background-color: transparent;
+    margin: 1px;
+    width: 100%;
+}
+.box{
+    padding: 20px;
+    flex: 1;
+    background-color: #113111;
+}
+.logo{
+    width: 100px;
+    float: left;
+    background-color: transparent;
+    
+    
+}
+.titre{
+    background-color: transparent;
+}
+.lien-bouton{
+    display: inline-block;
+    background-color: orangered;
+    color: #111111;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+
+    transition: background-color 0.3s ease;
+    
+}
+.lien-bouton:hover {
+    background-color: #fd6d38;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgb(0, 0, 0);
+    
+}
+.recettes{
+    background-color: #113111
+}
+.tableau{
+    border-collapse: collapse;
+    
+    
+}
+th{
+    border: 1px solid orangered;
+    color: white;
+    font-family: work sans;
+}
+td{
+    border: 1px solid orangered;
+    color: white;
+    font-family: work sans;
+}
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #072007;
+    padding: 15px;
+    text-align: center;
+    }
+
+.menu a {
+    color: #111111;
+    margin: 0 15px;
+    font-family: pirata one;
+    font-weight: bold;
+    }
+
+
+li{
+    font-family: work sans;
+}
+ul{
+    font-family: work sans;
+}
+ol{
+    font-family: work sans;
+}
